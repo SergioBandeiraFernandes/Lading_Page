@@ -11,6 +11,11 @@ header {
     opacity: 0.8;
 }
 
+.imagem_escudo {
+    width: 80px;
+    height: 80px;
+}
+
 main {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
